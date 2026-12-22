@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portafolio de diseño gráfico</title>
+<meta name="claude:search" content="Página web de portafolio para un diseñador gráfico, en español. Muestra proyectos ilustrados que se filtran por tipo, servicios, proceso de trabajo, perfil, preguntas frecuentes y contacto. Fondo rosa con vino y bermellón, con un cartel, una lata y un libro dibujados. También: sitio personal, portfolio, página de presentación.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffb3d1,#3a0a19);--ink:light-dark(#3a0a19,#ffd3e4);--paper:light-dark(#fff,#23050e);--red:#ff4a2e;--wine:#3a0a19;--line:light-dark(#3a0a1933,#ffd3e433)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Familjen Grotesk",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(16px,5vw,calc(50vw - 620px))}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0}
+h1{font-size:clamp(38px,5.4vw,52px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:22px;line-height:1.2}
+p{max-width:62ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);border-radius:99px;background:none;color:var(--ink);font:700 16px "Familjen Grotesk",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.on{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding:12px max(16px,5vw,calc(50vw - 620px))}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header a:hover{text-decoration:underline}
+header b{font-size:20px}
+nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:center;padding-block:16px 0}
+.hero>div{display:grid;gap:22px;padding-block:24px 48px}
+.hero svg{display:block;overflow:visible;width:100%;height:auto;align-self:end}
+.hero small{font-size:14px}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero>div{padding-bottom:20px}}
+</style>
+<header>
+  <a href="#inicio"><b>Diego Escalante</b></a>
+  <nav aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#servicios">Servicios</a><a href="#perfil">Perfil</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+<section class="band hero" id="inicio">
+  <div>
+    <h1>Diseño gráfico para marcas </h1>
+    <p>Trabajo con negocios, editoriales y proyectos culturales, desde la primera idea hasta el archivo listo para imprenta o pantalla.</p>
+    <div class="row"><a class="btn on" href="#trabajos">Ver trabajos</a><a class="btn" href="#contacto">Escribirme</a></div>
+    <small>Nombre, proyectos y datos de muestra.</small>
+  </div>
+  <svg viewBox="0 0 640 560" role="img" aria-label="Cartel del festival Marea, lata de café Nublo y libro de la librería Tilde sobre una mesa" font-family="Familjen Grotesk,Arial,sans-serif" font-weight="700">
+    <defs>
+      <linearGradient id="gm" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#1b0410" stop-opacity="0"/><stop offset="1" stop-color="#1b0410" stop-opacity=".5"/></linearGradient>
+      <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4a2e"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient>
+      <linearGradient id="gt" x1="0" x2="1"><stop offset="0" stop-color="#f4eef0"/><stop offset="1" stop-color="#a99aa0"/></linearGradient>
+      <clipPath id="cp"><path d="M0 0h300v420H0z"/></clipPath>
+      <clipPath id="cl"><path d="M0 60v210a100 24 0 0 0 200 0V60a100 24 0 0 1-200 0z"/></clipPath>
+      <symbol id="marea" viewBox="0 0 300 420"><g clip-path="url(#cp)">
+        <path fill="url(#gs)" d="M0 0h300v420H0z"/><circle cx="178" cy="172" r="92" fill="#ffe9c9"/>
+        <path fill="#ffb3d1" d="M0 232c50-44 96-44 150 0s104 40 150-6v200H0z"/>
+        <path fill="#d9264a" d="M0 282c44 34 92 34 150-4s110-36 150 2v150H0z"/>
+        <path fill="#3a0a19" d="M0 334c56-36 100-34 150 0s100 32 150-4v100H0z"/>
+        <path d="M0 232c50-44 96-44 150 0s104 40 150-6M0 282c44 34 92 34 150-4s110-36 150 2" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"/>
+        <text x="20" y="68" font-size="62" letter-spacing="-3" fill="#3a0a19">Marea</text>
+        <text x="20" y="392" font-size="16" fill="#ffd3e4">Festival de música junto al mar</text></g>
+      </symbol>
+      <symbol id="nublo" viewBox="0 0 200 300">
+        <path fill="#2743d9" d="M0 60v210a100 24 0 0 0 200 0V60z"/>
+        <g clip-path="url(#cl)"><path fill="#ffe9c9" d="M0 252c36-60 60-92 84-92s34 40 52 40 32-22 64-34v140H0z"/><path fill="#ff4a2e" d="M0 286c50-34 130-40 200-14v40H0z"/>
+        <path fill="#fff" transform="translate(26 58) scale(.72)" d="M44 176a20 20 0 0 1 4-39 28 28 0 0 1 52-8 22 22 0 0 1 36 16 16 16 0 0 1 0 31z"/></g>
+        <text x="100" y="124" text-anchor="middle" font-size="42" letter-spacing="-1" fill="#fff">Nublo</text>
+        <text x="100" y="278" text-anchor="middle" font-size="15" fill="#3a0a19">Café en grano</text>
+        <path fill="url(#gm)" d="M0 60v210a100 24 0 0 0 200 0V60z"/>
+        <path fill="url(#gt)" d="M-0 36v24a100 24 0 0 0 200 0V36z"/><ellipse cx="100" cy="36" rx="100" ry="24" fill="#f4eef0"/><ellipse cx="100" cy="36" rx="86" ry="18" fill="#cdbfc5"/><ellipse cx="100" cy="39" rx="84" ry="15" fill="#e6dde1"/>
+      </symbol>
+      <symbol id="tilde" viewBox="0 0 260 340">
+        <path fill="#fff" d="M12 8h246v326H12z"/><path stroke="#cdbfc5" stroke-width="1.5" d="M252 8v326M255 8v326"/>
+        <path fill="#ffc928" d="M0 0h248v340H0z"/><path fill="#e0a500" d="M0 0h20v340H0z"/>
+        <path fill="none" stroke="#3a0a19" stroke-width="38" stroke-linecap="round" d="M62 152c18-52 52-52 74-22s50 28 72-22"/>
+        <text x="42" y="268" font-size="60" letter-spacing="-3" fill="#3a0a19">Tilde</text><text x="44" y="298" font-size="16" fill="#3a0a19">Librería de barrio</text>
+      </symbol>
+    </defs>
+    <path fill="#d9264a" d="M0 470h2000v90H0z"/><path fill="#ff4a2e" d="M0 470h2000v14H0z"/>
+    <path fill="#3a0a19" opacity=".22" d="M196 44h322l26 426H222z"/>
+    <use href="#marea" x="176" y="18" width="323" height="452"/>
+    <path fill="#3a0a19" opacity=".35" d="M60 520h330l-40 22H90zM430 526h200l-30 20H450z"/>
+    <g transform="rotate(-5 150 400)"><use href="#tilde" x="36" y="246" width="214" height="280"/></g>
+    <use href="#nublo" x="414" y="230" width="204" height="306"/>
+  </svg>
+</section>
+
+<style>
+#trabajos{background:var(--paper)}
+.top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end;margin-bottom:32px}
+.top .btn{min-height:44px;padding:0 16px}.top .btn[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:40px 24px}
+#lista figure{margin:0 0 16px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+#lista svg{width:72%;height:76%;overflow:visible}
+#lista h3{margin-bottom:6px}#lista dl{margin-top:12px;border-top:1px solid var(--line);font-size:15px}
+#lista dl div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+#lista dt{font-weight:700}
+</style>
+<section class="band" id="trabajos">
+  <div class="top"><h2>Trabajos seleccionados</h2><div class="row" id="filtros" role="group" aria-label="Filtrar trabajos"></div></div>
+  <div id="lista" aria-live="polite"></div>
+</section>
+
+<style>
+#servicios{background:var(--red);color:var(--wine)}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:0 32px;margin-top:36px;padding:0;list-style:none}
+.serv li{border-top:2px solid;padding:18px 0 32px}.serv p{margin:8px 0}.serv p+p{font-weight:700}
+</style>
+<section class="band" id="servicios">
+  <h2>En qué puedo ayudarte</h2>
+  <ul class="serv">
+    <li><h3>Identidad de marca</h3><p>Logotipo, colores, tipografía y reglas de uso para que todo se vea de la misma familia.</p><p>Recibes: archivos del logotipo y manual en PDF.</p></li>
+    <li><h3>Empaque y etiquetas</h3><p>Diseño sobre la plantilla del fabricante, con jerarquía clara y prueba de color.</p><p>Recibes: artes finales y vista previa del producto.</p></li>
+    <li><h3>Editorial</h3><p>Portadas, libros, revistas y catálogos, con retícula y estilos de texto consistentes.</p><p>Recibes: PDF de imprenta y archivo editable.</p></li>
+    <li><h3>Carteles y campañas</h3><p>Una imagen principal que funciona en la calle y se adapta a cada formato.</p><p>Recibes: cartel y versiones para redes.</p></li>
+    <li><h3>Señalización</h3><p>Pictogramas, flechas y rótulos legibles para recorrer un espacio sin preguntar.</p><p>Recibes: sistema gráfico y planos de rótulos.</p></li>
+    <li><h3>Piezas digitales</h3><p>Plantillas para redes, presentaciones y banners que tu equipo puede actualizar.</p><p>Recibes: plantillas editables y guía breve.</p></li>
+  </ul>
+</section>
+
+<style>
+#proceso{background:var(--paper)}
+#proceso ol{list-style:none;padding:0;margin-top:36px}
+#proceso li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 32px;padding:20px;background:var(--bg);margin-bottom:6px}
+#proceso li:nth-child(2){margin-left:4%}#proceso li:nth-child(3){margin-left:8%}#proceso li:nth-child(4){margin-left:12%;background:var(--red);color:var(--wine)}
+@media(max-width:600px){#proceso li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="proceso">
+  <h2>Cómo es trabajar conmigo</h2>
+  <ol>
+    <li><h3>Conversamos</h3><p>Definimos objetivo, público, piezas, fecha y presupuesto. Con eso preparo una propuesta por escrito.</p></li>
+    <li><h3>Exploro</h3><p>Reviso referencias y competencia, y te muestro dos caminos visuales explicados.</p></li>
+    <li><h3>Afinamos</h3><p>Desarrollo el camino elegido y lo ajustamos en dos rondas de cambios.</p></li>
+    <li><h3>Entrego</h3><p>Recibes los archivos finales ordenados y acompaño la impresión o la publicación.</p></li>
+  </ol>
+</section>
+
+<style>
+.perfil{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px 64px}
+.perfil>div{display:grid;gap:18px;align-content:start}
+.perfil dl div{padding:14px 0;border-top:1px solid var(--line)}.perfil dt{font-weight:700}
+#dudas{margin-top:64px}#dudas h2{margin-bottom:24px}
+details{border-top:2px solid}details:last-child{border-bottom:2px solid}
+summary{cursor:pointer;font-weight:700;font-size:19px;padding:16px 0}details p{padding-bottom:20px}
+</style>
+<section class="band" id="perfil">
+  <div class="perfil">
+    <div><h2>Un poco sobre mí</h2>
+      <p>Soy Diego Escalante y me dedico al diseño gráfico independiente. Me interesan las ideas simples, la tipografía con carácter y los objetos impresos que dan ganas de conservar.</p>
+      <p>Trabajo directamente con cada cliente, sin intermediarios. Cuando el proyecto lo pide, sumo a personas de fotografía, ilustración o programación.</p></div>
+    <dl>
+      <div><dt>Especialidad</dt><dd>Identidad, empaque y diseño editorial</dd></div>
+      <div><dt>Herramientas</dt><dd>Illustrator, InDesign, Photoshop y Figma</dd></div>
+      <div><dt>Idiomas</dt><dd>Español e inglés</dd></div>
+      <div><dt>Modalidad</dt><dd>A distancia o en persona</dd></div>
+    </dl>
+  </div>
+  <div id="dudas"><h2>Preguntas frecuentes</h2>
+    <details open><summary>¿Qué necesitas para cotizar?</summary><p>Una descripción del proyecto, la lista de piezas, la fecha de entrega y, si ya existe, el material de tu marca.</p></details>
+    <details><summary>¿Cuánto tarda un proyecto?</summary><p>Depende del alcance y del tiempo de revisión. La propuesta incluye un calendario con cada entrega.</p></details>
+    <details><summary>¿Te encargas de la impresión?</summary><p>Preparo los archivos, pido pruebas y reviso el color con la imprenta. El costo de impresión se cotiza aparte.</p></details>
+    <details><summary>¿De quién son los derechos?</summary><p>Los usos permitidos y la cesión de derechos quedan por escrito en la propuesta, antes de empezar.</p></details>
+  </div>
+</section>
+</main>
+
+<style>
+#contacto{background:var(--wine);color:#ffd3e4;--ink:#ffd3e4;--bg:#3a0a19}
+#contacto{display:grid;gap:22px;justify-items:start}
+#correo{font-size:clamp(24px,5vw,44px);font-weight:700;overflow-wrap:anywhere;line-height:1.2;color:#ff8a72}
+#contacto small{width:100%;margin-top:32px;padding-top:20px;border-top:1px solid #ffd3e444;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer class="band" id="contacto">
+  <h2>¿Tienes un proyecto en mente?</h2>
+  <p>Cuéntame qué necesitas, para cuándo y dónde se va a usar.</p>
+  <a id="correo" href="mailto:hola@example.com">hola@example.com</a>
+  <button class="btn" id="copiar" type="button">Copiar correo</button>
+  <small><span>Diego Escalante, Publicista y diseñador gráfico</span><a href="#inicio">Volver arriba</a></small>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const umbral=`<svg viewBox="0 0 270 350" font-weight="700"><path fill="#1b0410" opacity=".25" d="M14 14h270v350H14z"/><path fill="#f4eef0" d="M0 0h270v350H0z"/>${[['#2743d9',105],['#ffb3d1',80],['#ff4a2e',55],['#3a0a19',30]].map(([c,r])=>`<path fill="${c}" d="M${135-r} 350V${230-(105-r)*.2}a${r} ${r} 0 0 1 ${2*r} 0V350z"/>`).join('')}<text x="18" y="62" font-size="58" letter-spacing="-3" fill="#3a0a19">Umbral</text><text x="20" y="86" font-size="15" fill="#3a0a19">Revista de arquitectura</text></svg>`;
+const tomate=(x,y)=>`<circle cx="${x}" cy="${y}" r="30" fill="#e2301b"/><path d="M${x-18} ${y-10}a22 22 0 0 1 14-12" stroke="#ffb09f" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+const huerta=`<svg viewBox="0 0 220 310" font-weight="700"><ellipse cx="124" cy="302" rx="104" ry="12" fill="#3a0a19" opacity=".3"/><path fill="#ffd9cc" d="M30 52h160c0 20 20 24 20 50v174a26 26 0 0 1-26 26H36a26 26 0 0 1-26-26V102c0-26 20-30 20-50z"/>${[[48,112],[108,104],[170,112],[46,268],[108,270],[172,268],[78,150],[142,150]].map(p=>tomate(...p)).join('')}<path fill="#fff" d="M10 150h200v92H10z"/><text x="110" y="196" text-anchor="middle" font-size="34" letter-spacing="-1" fill="#3a0a19">Huerta Sur</text><text x="110" y="222" text-anchor="middle" font-size="15" fill="#3a0a19">Tomate en conserva</text><path fill="#fff" opacity=".35" d="M22 102h9v44h-9zM22 246h9v34h-9z"/><rect x="22" y="14" width="176" height="42" rx="7" fill="#ffc928"/><path fill="#3a0a19" opacity=".18" d="M150 14h41a7 7 0 0 1 7 7v28a7 7 0 0 1-7 7h-41z"/></svg>`;
+const ruta=`<svg viewBox="0 0 300 300" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">${[['#2743d9','M35 105 105 35M55 35h50v50'],['#d9264a','M70 18c24 30 36 46 36 64a36 36 0 0 1-72 0c0-18 12-34 36-64z'],['#3a0a19','M22 66h96M22 40h96M36 66v44M104 66v44'],['#ff4a2e','M20 108 58 40l22 38 12-18 28 48z']].map(([c,d],i)=>`<g transform="translate(${i%2*156} ${(i>>1)*156})"><rect width="144" height="144" rx="14" fill="${c}" stroke="none"/><path d="${d}" transform="translate(2 4)"/></g>`).join('')}</svg>`;
+const uso=(id,w,h)=>`<svg viewBox="0 0 ${w} ${h}" font-weight="700"><path fill="#1b0410" opacity=".2" d="${id=='nublo'?`M20 ${h-26}h210l-20 26H30z`:`M14 14h${w}v${h}H14z`}"/><use href="#${id}" width="${w}" height="${h}"/></svg>`;
+const T=[
+['Festival Marea','Carteles','#ffc928',uso('marea',300,420),'Un sol y tres olas forman la imagen de un festival frente al mar.','Reconocerse de lejos','Cartel, pases y redes'],
+['Café Nublo','Empaque','#ffb3d1',uso('nublo',200,300),'Una lata que cuenta el origen del grano con montaña, nube y tierra.','Destacar en el estante','Lata, bolsa y etiquetas'],
+['Librería Tilde','Identidad','#2743d9',uso('tilde',260,340),'La virgulilla de la eñe se vuelve logotipo y saludo.','Un símbolo propio','Logotipo, bolsas y separadores'],
+['Revista Umbral','Editorial','#ff4a2e',umbral,'Cada portada se construye con una puerta distinta.','Dar unidad a la serie','Portada, retícula e interiores'],
+['Huerta Sur','Empaque','#ffe9c9',huerta,'Etiqueta sobria que deja ver el producto y habla con pocas palabras.','Mostrar el ingrediente','Etiqueta, tapa y caja'],
+['Parque Ruta','Señalización','#ffb3d1',ruta,'Familia de pictogramas de trazo grueso, legible a distancia.','Orientar sin texto','Pictogramas y rótulos']];
+$('lista').innerHTML=T.map(t=>`<article data-t="${t[1]}"><figure style="background:${t[2]}" role="img" aria-label="Pieza de ${t[0]}">${t[3]}</figure><h3>${t[0]}</h3><p>${t[4]}</p><dl><div><dt>Tipo</dt><dd>${t[1]}</dd></div><div><dt>Reto</dt><dd>${t[5]}</dd></div><div><dt>Piezas</dt><dd>${t[6]}</dd></div></dl></article>`).join('');
+$('filtros').innerHTML=['Todos',...new Set(T.map(t=>t[1]))].map((c,i)=>`<button type="button" class="btn" aria-pressed="${!i}">${c}</button>`).join('');
+$('filtros').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ for(const x of $('filtros').children)x.setAttribute('aria-pressed',x===b);
+ for(const a of $('lista').children)a.hidden=b.textContent!=='Todos'&&a.dataset.t!==b.textContent};
+$('copiar').onclick=async()=>{try{await navigator.clipboard.writeText($('correo').textContent);$('copiar').textContent='Correo copiado'}catch{$('copiar').textContent='Selecciona el correo para copiarlo'}
+ setTimeout(()=>$('copiar').textContent='Copiar correo',2500)};
+}
+</script>
+</body>
+</html>
